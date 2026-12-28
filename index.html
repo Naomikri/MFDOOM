@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MF DOOM</title>
+  <meta name="description" content="A tribute to MF DOOM: the man, the myth, the legend, his albums and upcoming events.">
+  <meta name="theme-color" content="#000000">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+
+  <!-- ========== Navigation ========== -->
+  <header class="header">
+    <nav class="header__nav" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#music">His music</a>
+      <a href="#events">Events</a>
+    </nav>
+    <a class="header__logo" href="#top" aria-label="MF DOOM, back to top"><img src="images/logo.webp" width="143" height="75" alt=""></a>
+  </header>
+
+  <main>
+
+    <!-- ========== Hero ========== -->
+    <section class="hero">
+      <h1 class="hero__title">
+        <span class="hero__mf">MF</span>
+        <span class="hero__middle">(mother <br>fucking)</span>
+        <span class="hero__doom">DOOM</span>
+      </h1>
+      <div class="hero__mask">
+        <img src="images/mask.webp" width="677" height="874" alt="MF DOOM's metal mask">
+        <!-- The eyes are drawn on top of the picture so the pupils can move -->
+        <svg class="eyes" viewBox="0 0 677 874" aria-hidden="true">
+          <defs>
+            <clipPath id="eye-left"><path d="M229 136 L523 170 C520 225 495 288 405 288 C330 288 262 258 242 222 C230 200 229 170 229 136Z"/></clipPath>
+            <clipPath id="eye-right"><path d="M964 173 L1259 145 C1262 205 1252 235 1222 258 C1190 282 1140 292 1090 291 C1050 289 1010 272 995 255 C978 232 968 200 964 173Z"/></clipPath>
+          </defs>
+          <g transform="translate(90 320) scale(.33333)">
+            <g clip-path="url(#eye-left)"><rect x="220" y="130" width="310" height="165"/><circle class="pupil" cx="322" cy="183" r="66"/></g>
+            <g clip-path="url(#eye-right)"><rect x="955" y="140" width="310" height="155"/><circle class="pupil" cx="1060" cy="183" r="66"/></g>
+          </g>
+        </svg>
+      </div>
+    </section>
+
+    <!-- ========== The man / the myth / the legend ========== -->
+    <section class="story" id="about" aria-label="The story of MF DOOM">
+      <div class="story__panels">
+
+        <article class="panel panel--man is-active" id="panel-man" role="tabpanel" aria-labelledby="tab-man">
+          <div class="panel__text">
+            <h2>The man</h2>
+            <p>MF DOOM was born Daniel Dumile in London in 1971 and grew up between the UK and Long Island, New York, absorbing hip-hop at the moment it was still inventing itself.</p>
+            <p>As a teenager he fell in love with rhyme schemes, comic books, and the technical swagger of artists like Rakim and KRS-One, spending long hours studying flows and writing his own verses.</p>
+            <p>After personal loss and industry setbacks, Dumile retreated from the spotlight.</p>
+          </div>
+          <div class="panel__art">
+            <img src="images/the-man.webp" width="1051" height="911" alt="Paper cut-out of a New York bridge">
+          </div>
+        </article>
+
+        <article class="panel panel--myth" id="panel-myth" role="tabpanel" aria-labelledby="tab-myth">
+          <div class="panel__text">
+            <h2>The myth</h2>
+            <p>After returning to music in the late 1990s, Daniel Dumile re-emerged as MF DOOM wearing a metal mask inspired by Marvel’s Doctor Doom.</p>
+            <p>The mask was not just a visual gimmick, but a conceptual shield. It allowed him to separate the man from the character, turning MF DOOM into a supervillain persona rather than a traditional rapper.</p>
+            <p>By hiding his face, he shifted attention away from celebrity and toward pure lyrical performance, myth, and storytelling. The mask gave him freedom to exaggerate, to lie, to invent.</p>
+          </div>
+          <div class="panel__art">
+            <img src="images/the-myth.webp" width="863" height="928" alt="Comic-style masked villain in a green hood raising a glass">
+          </div>
+        </article>
+
+        <article class="panel panel--legend" id="panel-legend" role="tabpanel" aria-labelledby="tab-legend">
+          <div class="panel__text">
+            <h2>The legend</h2>
+            <p>By the 2010s, MF DOOM was no longer just a rapper, but a mythic figure in hip-hop culture.</p>
+            <p>His death was announced on December 31, 2020, though he had actually passed away on October 31, 2020. The news shocked the music world.</p>
+            <p>In 2023, his wife, Jasmine Dumile, revealed that DOOM died after suffering a severe reaction to blood pressure medication while being treated in a hospital in the UK.</p>
+          </div>
+          <div class="panel__art">
+            <img src="images/the-legend.webp" width="611" height="611" alt="Paper cut-out of a record player">
+          </div>
+        </article>
+
+      </div>
+
+      <div class="story__tabs" role="tablist" aria-label="Chapters">
+        <button class="tab is-active" id="tab-man" role="tab" aria-controls="panel-man" aria-selected="true">The man<span class="tab__bar"></span></button>
+        <button class="tab" id="tab-myth" role="tab" aria-controls="panel-myth" aria-selected="false" tabindex="-1">The myth<span class="tab__bar"></span></button>
+        <button class="tab" id="tab-legend" role="tab" aria-controls="panel-legend" aria-selected="false" tabindex="-1">The legend<span class="tab__bar"></span></button>
+      </div>
+    </section>
+
+    <!-- ========== Albums ========== -->
+    <section class="albums" id="music" aria-label="Albums">
+      <div class="albums__stage">
+
+        <div class="player">
+          <p class="player__label">Now playing</p>
+          <div class="player__box">
+            <img class="player__cover" src="images/cover-mmfood.webp" width="66" height="66" alt="">
+            <div class="player__track">
+              <p class="player__song">Rapp snitches kishes</p>
+              <p class="player__artist">MF DOOM</p>
+            </div>
+            <button class="player__toggle" type="button" aria-label="Play" aria-pressed="false">
+              <svg class="icon-play" viewBox="0 0 27 30" aria-hidden="true"><path d="M0 2.50372V27.4149C0 29.3242 2.05395 30.5288 3.72038 29.5968L24.8885 17.757C26.9208 16.6202 26.9395 13.7021 24.9219 12.5394L3.74825 0.337648C2.08158 -0.622803 0 0.580121 0 2.50372Z"/></svg>
+              <svg class="icon-pause" viewBox="12 8 23 31" aria-hidden="true"><path d="M12 10C12 8.89543 12.8954 8 14 8H19C20.1046 8 21 8.89543 21 10V37C21 38.1046 20.1046 39 19 39H14C12.8954 39 12 38.1046 12 37V10Z"/><path d="M26 10C26 8.89543 26.8954 8 28 8H33C34.1046 8 35 8.89543 35 10V37C35 38.1046 34.1046 39 33 39H28C26.8954 39 26 38.1046 26 37V10Z"/></svg>
+            </button>
+            <span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span>
+          </div>
+        </div>
+
+        <div class="record">
+          <img class="record__vinyl" src="images/vinyl.webp" width="450" height="450" alt="">
+          <button class="record__sleeve" type="button" aria-label="Shuffle: show the next album">
+            <img class="is-active" src="images/album-mmfood.webp" width="595" height="609" alt="">
+            <img src="images/album-born-like-this.webp" width="595" height="609" alt="">
+            <img src="images/album-madvillainy.webp" width="595" height="609" alt="">
+            <span class="record__shuffle" aria-hidden="true">Shuffle
+              <svg viewBox="0 0 24 24"><path d="M3 7h3c5 0 7 10 12 10h3M3 17h3c1.800 0 3.200-1.300 4.400-3M13.600 10C14.800 8.300 16.200 7 18 7h3M18.500 4.500 21 7l-2.500 2.500M18.500 14.500 21 17l-2.500 2.500"/></svg>
+            </span>
+          </button>
+          <img class="record__hand" src="images/hand.webp" width="738" height="656" alt="">
+        </div>
+
+        <div class="albums__info" aria-live="polite">
+          <h2 class="albums__title">MMM..FOOD (2004)</h2>
+          <p class="albums__text">On the surface, it is an album obsessed with food: snacks, indulgence. But underneath, it is about consumption itself. Fame, desire, greed, and identity all get chewed up and spit back out through DOOM’s rhyme schemes.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ========== Upcoming events ========== -->
+    <section class="events" id="events">
+      <div class="events__glow"></div>
+      <h2 class="events__title"><span>Upcoming</span> <span>Events</span></h2>
+      <picture>
+        <source media="(prefers-reduced-motion: reduce)" srcset="images/doom-dj.webp">
+        <img class="events__dj events__dj--left" src="images/doom-dj.gif" width="535" height="420" alt="">
+      </picture>
+      <picture>
+        <source media="(prefers-reduced-motion: reduce)" srcset="images/doom-dj.webp">
+        <img class="events__dj events__dj--right" src="images/doom-dj.gif" width="535" height="420" alt="">
+      </picture>
+      <button class="events__ticket" type="button" aria-pressed="false">
+        <img src="images/ticket.webp" width="1093" height="390" alt="Event ticket: September 22nd, Friday, 18:00 to 22:00. Jam session, 90's hip-hop, live music, open bar.">
+      </button>
+    </section>
+
+  </main>
+
+  <!-- ========== Footer ========== -->
+  <footer class="footer">
+    <img class="footer__graffiti footer__graffiti--west" src="images/graffiti-west.webp" width="446" height="401" alt="">
+    <img class="footer__graffiti footer__graffiti--mjk" src="images/graffiti-mjk.webp" width="413" height="248" alt="">
+    <img class="footer__graffiti footer__graffiti--blue" src="images/graffiti-blue.webp" width="326" height="248" alt="">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="images/dumpster.webp">
+      <img class="footer__dumpster" src="images/dumpster.gif" width="640" height="410" alt="Green dumpster with MF DOOM graffiti">
+    </picture>
+
+    <div class="newsletter">
+      <p class="newsletter__eyebrow">By the way</p>
+      <h2 class="newsletter__title">Subscribe for our newslatter</h2>
+      <p class="newsletter__subtitle">No junk, We promise we’re cool.</p>
+      <form class="newsletter__form">
+        <input type="email" name="email" placeholder="E-mail" aria-label="E-mail" autocomplete="email" required>
+        <button type="submit" aria-label="Subscribe">
+          <svg viewBox="0 0 18 12" aria-hidden="true"><path d="M0.55 5.51H17.08M12.12 10.47L17.08 5.51L12.12 0.55"/></svg>
+        </button>
+      </form>
+      <p class="newsletter__status" role="status"></p>
+    </div>
+
+    <div class="footer__bottom">
+      <p>© 2026— Copyright</p>
+      <ul class="footer__social">
+        <li><a href="https://www.instagram.com/" aria-label="Instagram"><img src="images/instagram.svg" width="24" height="24" alt=""></a></li>
+        <li><a href="https://telegram.org/" aria-label="Telegram"><img src="images/telegram.svg" width="24" height="24" alt=""></a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
